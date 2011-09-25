@@ -1,5 +1,7 @@
 This plugin is used to counter X-RAY Client mods.
+
 It modifies data that are sent to clients to hide blocks of your choice, such as Ore, chests, dungeons, etc.
+
 It does not manipulate blocks in the world file, thus is safe to use.
 
 # Features #
