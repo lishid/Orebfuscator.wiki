@@ -1,6 +1,6 @@
 ## Configuration Explanation
 
-`Integers:
+Integers:
 
 
 EngineMode:
@@ -62,11 +62,11 @@ This will be used for Darkness Obfuscated blocks to come back.
 
 TransparentBlocks:
 Blocks to be taken as transparent when checked.
-Air (0) is taken into account automatically, no need to add it manually.`
+Air (0) is taken into account automatically, no need to add it manually.
 
 ## Default Configuration:
 
-`Integers:
+Integers:
     EngineMode: 2
     InitialRadius: 1
     UpdateRadius: 2
@@ -173,4 +173,3 @@ Lists:
     - 113
     - 114
     - 115
-`
