@@ -3,66 +3,66 @@
 Integers:
 
 
-EngineMode:
-1 - Obfuscate with stone block
-2 - Obfuscate with a random block from RandomBlocks
-
-
-InitialRadius:
-Radius to search for transparent blocks when the initial chunks are sent.
-RECOMMENDED VALUE: 3 OR BELOW
-
-UpdateRadius:
-Radius of update to let player see ore, Used to expose obfuscated ore
-Triggered when on block destroy, on block damage and on creeper explode
+	EngineMode:
+	1 - Obfuscate with stone block
+	2 - Obfuscate with a random block from RandomBlocks
+	
+	
+	InitialRadius:
+	Radius to search for transparent blocks when the initial chunks are sent.
+	RECOMMENDED VALUE: 3 OR BELOW
+	
+	UpdateRadius:
+	Radius of update to let player see ore, Used to expose obfuscated ore
+	Triggered when on block destroy, on block damage and on creeper explode
 
 
 
 Booleans:
 
-Enabled:
-Whether to run obfuscation engines or not
-
-DarknessHideBlocks:
-Hide blocks from DarknessObfuscateBlocks when light level is 0
-
-UpdateOnDamage:
-Update nearby blocks when a block is damaged
-
-UpdateOnExplosion:
-Update nearby blocks when a creeper explode
-
-NoObfuscationForPermission:
-Permissions node owners have permission to see the real world
-
-NoObfuscationForOps:
-Ops have permission to see the real world
-
-UpdateOnBreak:
-Update nearby blocks when a block is broken
+	Enabled:
+	Whether to run obfuscation engines or not
+	
+	DarknessHideBlocks:
+	Hide blocks from DarknessObfuscateBlocks when light level is 0
+	
+	UpdateOnDamage:
+	Update nearby blocks when a block is damaged
+	
+	UpdateOnExplosion:
+	Update nearby blocks when a creeper explode
+	
+	NoObfuscationForPermission:
+	Permissions node owners have permission to see the real world
+	
+	NoObfuscationForOps:
+	Ops have permission to see the real world
+	
+	UpdateOnBreak:
+	Update nearby blocks when a block is broken
 
 
 
 Lists:
 
-ObfuscateBlocks:
-Blocks to obfuscate. Put ores and chests here.
-
-RandomBlocks:
-Used when EngineMode is 2
-List of blocks used to randomly replace ore/stone/chest/etc with when obfuscating.
-
-DarknessObfuscateBlocks:
-Blocks to obfuscate by darkness (light level of 0)
-This is independant of ObfuscateBlocks.
-
-LightEmissionBlocks:
-Blocks that emits light.
-This will be used for Darkness Obfuscated blocks to come back.
-
-TransparentBlocks:
-Blocks to be taken as transparent when checked.
-Air (0) is taken into account automatically, no need to add it manually.
+	ObfuscateBlocks:
+	Blocks to obfuscate. Put ores and chests here.
+	
+	RandomBlocks:
+	Used when EngineMode is 2
+	List of blocks used to randomly replace ore/stone/chest/etc with when obfuscating.
+	
+	DarknessObfuscateBlocks:
+	Blocks to obfuscate by darkness (light level of 0)
+	This is independant of ObfuscateBlocks.
+	
+	LightEmissionBlocks:
+	Blocks that emits light.
+	This will be used for Darkness Obfuscated blocks to come back.
+	
+	TransparentBlocks:
+	Blocks to be taken as transparent when checked.
+	Air (0) is taken into account automatically, no need to add it manually.
 ```
 
 ## Default Configuration:
