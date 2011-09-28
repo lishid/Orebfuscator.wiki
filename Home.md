@@ -18,3 +18,4 @@ It does not manipulate blocks in the world file, thus is safe to use.
 * [[Configuration]]
 * [[Commands]]
 * [[Permissions]]
+* [[Version History]]
