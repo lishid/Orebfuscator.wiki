@@ -1,18 +1,24 @@
 ### Version 0.9.7 - Coming soon.
 * Fix compression errors.
+
 ### Version 0.9.6
 * Insane CPU/Memory optimization, around ~350% improvement!
+
 ### Version 0.9.5
 * Optimization on algorithm and memory usage
+
 ### Version 0.9.3
 * Fix Infinite loop! (SORRY!!)
+
 ### Version 0.9.2
 * Fix Darkness Obfuscation bug.
+
 ### Version 0.9.1
 * Many major bugfixes that caused problems.
 * A few optimization on algorithms.
 * Fixed config system not working.
 * New Packet management system that gives players equal priorities thus not causing lag on players logging in after others.
 * Many new commands
+
 ### Version 0.9.0
 * Releasing my awesome plugin
