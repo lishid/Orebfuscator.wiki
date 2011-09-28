@@ -25,7 +25,10 @@ Booleans:
 	
 	DarknessHideBlocks:
 	Hide blocks from DarknessObfuscateBlocks when light level is 0
-	
+
+	UpdateOnPhysics:
+	Update nearby blocks when a sand/gravel falls
+
 	UpdateOnDamage:
 	Update nearby blocks when a block is damaged
 	
@@ -71,6 +74,7 @@ Integers:
     EngineMode: 2
     InitialRadius: 1
     UpdateRadius: 2
+    ProcessingThreads: 1
 Booleans:
     Enabled: true
     UpdateOnPhysics: true
