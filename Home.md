@@ -13,9 +13,10 @@ It does not manipulate blocks in the world file, thus is safe to use.
 * Different hiding mode, or scrambling.
 * Extensive configuration. Change updating methods depending on your bandwidth and processing speed.
 
-# Setup #
+# Navigation #
 
 * [[Configuration]]
 * [[Commands]]
 * [[Permissions]]
 * [[Version History]]
+* [[Plugin History]]
