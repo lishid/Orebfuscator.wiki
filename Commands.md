@@ -1,8 +1,14 @@
 ## Commands
 ```
-Use command "/ofc engine <1|2>" to set engine mode to 1 or 2
-Use command "/ofc reload" to reload from config file
-Use command "/ofc disable" to disable obfuscating for everyone
-Use command "/ofc enable" to enable obfuscating
-Use command "/ofc status" to show the status of Orebfuscator
+           /ofc engine <1/2> - Set engine mode to 1 or 2
+           /ofc threads - Set number of processing threads allowed
+           /ofc updateradius - Set block update radius
+           /ofc initialradius - Set initial obfuscation radius
+           /ofc <enable/disable> - enable/disable ore obfuscation
+           /ofc <enable/disable> <updatebreak|updatedamage> - Change update triggers
+           /ofc <enable/disable> <updatephysics|updateexplosion> - Change update triggers
+           /ofc <enable/disable> <darknesshide> - no light obfuscate
+           /ofc <enable/disable> <op|perms> - op/permissions
+           /ofc reload - Reload from config file
+           /ofc status - Show status of Orebfuscator
 ```
