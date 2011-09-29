@@ -1,5 +1,9 @@
-### Version 0.9.7 - Coming soon.
+### Version 0.9.8
+* New commands! use /ofc to see all the commands
+
+### Version 0.9.7
 * Fix compression errors.
+* Fix index calculation error causing strips of wrongly calculated ores.
 
 ### Version 0.9.6
 * Insane CPU/Memory optimization, around ~350% improvement!
