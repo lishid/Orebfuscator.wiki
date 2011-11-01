@@ -1,3 +1,7 @@
+### Version 1.0.0
+* Allowed InitialRadius to be set to 0
+* Per world disable/enable obfusacation
+
 ### Version 0.9.8
 * New commands! use /ofc to see all the commands
 
