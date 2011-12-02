@@ -1,3 +1,6 @@
+### Version 1.1.0
+* Updated to work with CB 1550
+
 ### Version 1.0.0
 * Allowed InitialRadius to be set to 0
 * Per world disable/enable obfusacation
