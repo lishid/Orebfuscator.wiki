@@ -1,3 +1,9 @@
+### Version 1.1.2
+* Fixed WorldEdit bug
+
+### Version 1.1.1
+* Fixed infinite loop
+
 ### Version 1.1.0
 * Updated to work with CB 1550
 
