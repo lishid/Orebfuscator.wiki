@@ -1,4 +1,7 @@
 ### Version 1.1.2
+* Now fully compatible with Spout
+
+### Version 1.1.2
 * Fixed WorldEdit bug
 
 ### Version 1.1.1
