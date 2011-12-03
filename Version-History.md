@@ -1,4 +1,4 @@
-### Version 1.1.2
+### Version 1.1.3
 * Now fully compatible with Spout
 
 ### Version 1.1.2
