@@ -9,7 +9,10 @@
            /ofc <enable/disable> <updatephysics|updateexplosion> - Change update triggers
            /ofc <enable/disable> <darknesshide> - no light obfuscate
            /ofc <enable/disable> <op|perms> - op/permissions
-           /<command> <enable/disable> world <worldname> - per world Disable/Enable obfuscation
+           /ofc  <enable/disable> cache - chunk caching
+           /ofc  <enable/disable> world <worldname> - per world Disable/Enable obfuscation
+           /ofc  <enable/disable> world <worldname>
+           /ofc  clearcache - Clear all cache
            /ofc reload - Reload from config file
            /ofc status - Show status of Orebfuscator
 ```
