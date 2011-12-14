@@ -1,3 +1,7 @@
+### Version 1.1.4
+* Changed command execution coding
+* Changed block updating to use Minecraft default instead. This should speed things up.
+
 ### Version 1.1.3
 * Now fully compatible with Spout
 
