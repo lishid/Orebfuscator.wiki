@@ -1,3 +1,6 @@
+### Version 1.2.1
+* Caching!
+
 ### Version 1.1.4
 * Changed command execution coding
 * Changed block updating to use Minecraft default instead. This should speed things up.
