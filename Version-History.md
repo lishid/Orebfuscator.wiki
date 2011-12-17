@@ -1,4 +1,4 @@
-### Version 1.2.1
+### Version 1.2.2
 * Fixed block update issue caused by earlier edit (1.1.4)
 
 ### Version 1.2.1
