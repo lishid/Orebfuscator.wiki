@@ -15,4 +15,5 @@
            /ofc  clearcache - Clear all cache
            /ofc reload - Reload from config file
            /ofc status - Show status of Orebfuscator
+           /chunk [radius] - Resend chunks within a certain radius around the player
 ```
