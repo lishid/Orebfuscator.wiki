@@ -1,3 +1,9 @@
+### Version 1.2.4
+* Fixed threading-related lag
+
+### Version 1.2.3
+* Fixed Spout-related 'holes' in the world
+
 ### Version 1.2.2
 * Fixed block update issue caused by earlier edit (1.1.4)
 
