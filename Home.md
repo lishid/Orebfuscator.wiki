@@ -1,4 +1,4 @@
-This plugin is used to counter X-RAY Client mods.
+This plugin is used to counter X-Ray Client mods.
 
 It modifies data that are sent to clients to hide blocks of your choice, such as Ore, chests, dungeons, etc.
 
