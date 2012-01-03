@@ -1,4 +1,7 @@
 ### Version 1.2.4
+* Engine mode 3, uses a different random generation code than Engine mode 2 (with similar results).
+
+### Version 1.2.4
 * Fixed threading-related lag
 
 ### Version 1.2.3
