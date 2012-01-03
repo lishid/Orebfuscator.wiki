@@ -1,4 +1,4 @@
-### Version 1.2.4
+### Version 1.2.5
 * Engine mode 3, uses a different random generation code than Engine mode 2 (with similar results).
 
 ### Version 1.2.4
