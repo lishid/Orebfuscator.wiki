@@ -1,3 +1,6 @@
+### Version 1.2.6
+* Fixed disabledWorlds not using the correct name
+
 ### Version 1.2.5
 * Engine mode 3, uses a different random generation code than Engine mode 2 (with similar results).
 
