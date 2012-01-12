@@ -1,43 +1,46 @@
+### Version 1.2.7
+* Fixed extreme lag with Spout (updated SpoutBridge as well).
+
 ### Version 1.2.6
-* Fixed disabledWorlds not using the correct name
+* Fixed DisabledWorlds not using the correct name.
 
 ### Version 1.2.5
 * Engine mode 3, uses a different random generation code than Engine mode 2 (with similar results).
 
 ### Version 1.2.4
-* Fixed threading-related lag
+* Fixed threading-related lag.
 
 ### Version 1.2.3
-* Fixed Spout-related 'holes' in the world
+* Fixed Spout-related 'holes' in the world.
 
 ### Version 1.2.2
-* Fixed block update issue caused by earlier edit (1.1.4)
+* Fixed block update issue caused by earlier edit (1.1.4).
 
 ### Version 1.2.1
 * Caching!
 
 ### Version 1.1.4
-* Changed command execution coding
+* Changed command execution coding.
 * Changed block updating to use Minecraft default instead. This should speed things up.
 
 ### Version 1.1.3
-* Now fully compatible with Spout
+* Now fully compatible with Spout.
 
 ### Version 1.1.2
-* Fixed WorldEdit bug
+* Fixed WorldEdit bug.
 
 ### Version 1.1.1
-* Fixed infinite loop
+* Fixed infinite loop.
 
 ### Version 1.1.0
-* Updated to work with CB 1550
+* Updated to work with CB 1550.
 
 ### Version 1.0.0
-* Allowed InitialRadius to be set to 0
-* Per world disable/enable obfusacation
+* Allowed InitialRadius to be set to 0.
+* Per world disable/enable obfuscation.
 
 ### Version 0.9.8
-* New commands! use /ofc to see all the commands
+* New commands! use /ofc to see all the commands.
 
 ### Version 0.9.7
 * Fix compression errors.
@@ -47,7 +50,7 @@
 * Insane CPU/Memory optimization, around ~350% improvement!
 
 ### Version 0.9.5
-* Optimization on algorithm and memory usage
+* Optimization on algorithm and memory usage.
 
 ### Version 0.9.3
 * Fix Infinite loop! (SORRY!!)
@@ -60,7 +63,7 @@
 * A few optimization on algorithms.
 * Fixed config system not working.
 * New Packet management system that gives players equal priorities thus not causing lag on players logging in after others.
-* Many new commands
+* Many new commands.
 
 ### Version 0.9.0
-* Releasing my awesome plugin
+* Releasing my awesome plugin.
