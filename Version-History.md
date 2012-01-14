@@ -2,6 +2,7 @@
 * Refactored method names in OrebfuscatorConfig to conform to programming standards.
 * Added new thread to update block events.
 * Added verbose mode.
+* Merged Engine mode 2 and 3
 
 ### Version 1.2.8
 * Now uses RegionFile for Chunk cache.
