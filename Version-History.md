@@ -1,4 +1,12 @@
 ### Version 1.2.7
+* Refactored method names in OrebfuscatorConfig to conform to programming standards.
+* Added new thread to update block events.
+* Added verbose mode.
+
+### Version 1.2.8
+* Now uses RegionFile for Chunk cache.
+
+### Version 1.2.7
 * Fixed extreme lag with Spout (updated SpoutBridge as well).
 
 ### Version 1.2.6
