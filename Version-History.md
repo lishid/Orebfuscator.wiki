@@ -1,4 +1,4 @@
-### Version 1.2.7
+### Version 1.2.9
 * Refactored method names in OrebfuscatorConfig to conform to programming standards.
 * Added new thread to update block events.
 * Added verbose mode.
