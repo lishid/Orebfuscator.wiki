@@ -1,18 +1,18 @@
 ### Version 1.3.2
-* Updated to CB 1.1
-* Integrated ChunkScrambler
-* Better caching features
-* Custom RegionFiles
-* Merged SpoutBridge
+* Updated to CB 1.1.
+* Integrated ChunkScrambler.
+* Better caching features.
+* Custom RegionFiles.
+* Merged SpoutBridge.
 * Added some memory fix.
-* Added new CB Events
-* Added PluginMetrics R3
+* Added new CB Events.
+* Added PluginMetrics R3.
 
 ### Version 1.2.9
 * Refactored method names in OrebfuscatorConfig to conform to programming standards.
 * Added new thread to update block events.
 * Added verbose mode.
-* Merged Engine mode 2 and 3
+* Merged Engine mode 2 and 3.
 
 ### Version 1.2.8
 * Now uses RegionFile for Chunk cache.
