@@ -1,3 +1,9 @@
+### Version 1.3.4
+* Fix RandomOres going missing when using multiple threads.
+
+### Version 1.3.3
+* Fix metrics addon error on startup.
+
 ### Version 1.3.2
 * Updated to CB 1.1.
 * Integrated ChunkScrambler.
