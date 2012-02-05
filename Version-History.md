@@ -1,5 +1,5 @@
 ### Version 1.3.4
-* Fix default config problem and config override problem.
+* Fix default config problem and config overwrite problem.
 
 ### Version 1.3.4
 * Fix RandomOres going missing when using multiple threads.
