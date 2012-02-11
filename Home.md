@@ -8,11 +8,7 @@ It does not manipulate blocks in the world file, thus is safe to use.
 
 ChunkScrambler is integrated in Orebfuscator.
 
-This add-on uses a different seed when generating Ores and other resources.
-
-This is used because X-RAY hackers can easily generate a SSP world with the server seed and X-RAY the location of the ores.
-
-THIS ONLY WORKS WHEN NEW CHUNKS ARE FRESHLY GENERATED.
+More information: [[ChunkScrambler]]
 
 ## Features
 * Advanced algorithm that hides ore, chest and and anything you specify in the configuration.
