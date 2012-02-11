@@ -14,7 +14,7 @@ This is used because X-RAY hackers can easily generate a SSP world with the serv
 
 THIS ONLY WORKS WHEN NEW CHUNKS ARE FRESHLY GENERATED.
 
-# Features
+## Features
 * Advanced algorithm that hides ore, chest and and anything you specify in the configuration.
 * Spout and NoLagg compatible.
 * Easy to install.
