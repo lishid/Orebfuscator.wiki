@@ -1,11 +1,15 @@
-### Version 1.3.4
-* Fix default config problem and config overwrite problem.
+### Version 1.3.5
+* Fixed Metrics add-on error on startup.
+
+### Version 1.3.5
+* Fixed default config problem and config overwrite problem.
+* Updated Metrics add-on.
 
 ### Version 1.3.4
-* Fix RandomOres going missing when using multiple threads.
+* Fixed RandomOres going missing when using multiple threads.
 
 ### Version 1.3.3
-* Fix metrics addon error on startup.
+* Fixed Metrics addon error on startup.
 
 ### Version 1.3.2
 * Updated to CB 1.1.
