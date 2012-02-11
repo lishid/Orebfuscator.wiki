@@ -1,181 +1,96 @@
 ## Configuration Explanation
-```
+
 Integers:
 
 
 	EngineMode:
-	1 - Obfuscate with stone block
-	2 - Obfuscate with a random block from RandomBlocks
+	1 - Replace target blocks with stone.
+	2 - Replace target blocks with a random block from RandomBlocks.
 	
 	
 	InitialRadius:
 	Radius to search for transparent blocks when the initial chunks are sent.
-	RECOMMENDED VALUE: 3 OR BELOW
+	Default: 1
+	Recommended: less than 4
 	
 	UpdateRadius:
-	Radius of update to let player see ore, Used to expose obfuscated ore
-	Triggered when on block destroy, on block damage and on creeper explode
-
-
+	This value determines how many blocks within a certain radius will be revealed when a block change.
+	Triggered when block is hit, destroyed or changed.
+	Default: 2
+	Recommended: 2-5
+	
+	ProcessingThreads:
+	Number of threads used to obfuscate chunks.
+	Default: 1
+	Recommended: anything from 1 to NumberOfCores-1
+	
+	MaxLoadedCacheFiles:
+	Number of files open for caching
+	Default: 64
+	
+	Seed:
+	Seed used for [[ChunkScrambler]] when generating ores
+	Default: A random value
 
 Booleans:
 
 	Enabled:
 	Whether to run obfuscation engines or not
 	
+	UpdateThread:
+	Use a separate thread to calculate the blocks to be sent for updates.
+	
+	UseCache:
+	Use a caching system to reduce CPU load.
+	
+	UseChunkScrambler:
+	Enable integrated [[ChunkScrambler]]
+	
 	DarknessHideBlocks:
 	Hide blocks from DarknessObfuscateBlocks when light level is 0
-
-	UpdateOnPhysics:
-	Update nearby blocks when a sand/gravel falls
-
+	
+	UpdateOnBreak:
+	Update nearby blocks when a block is broken
+	
 	UpdateOnDamage:
 	Update nearby blocks when a block is damaged
+	
+	UpdateOnPhysics:
+	Update nearby blocks when a sand/gravel falls
 	
 	UpdateOnExplosion:
 	Update nearby blocks when a creeper explode
 	
-	NoObfuscationForPermission:
-	Permissions node owners have permission to see the real world
+	UpdateOnHoe:
+	Update nearby blocks when a dirt/grass becomes farmland
 	
 	NoObfuscationForOps:
 	Ops have permission to see the real world
 	
-	UpdateOnBreak:
-	Update nearby blocks when a block is broken
-
+	NoObfuscationForPermission:
+	Permissions node owners have permission to see the real world
+	
+	VerboseMode:
+	Outputs lots of information useful for debugging on test servers.
 
 
 Lists:
 
 	ObfuscateBlocks:
-	Blocks to obfuscate. Put ores and chests here.
+	Blocks to obfuscate. Put ores and chest here.
 	
 	RandomBlocks:
 	Used when EngineMode is 2
-	List of blocks used to randomly replace ore/stone/chest/etc with when obfuscating.
+	List of blocks used to randomly replace target blocks with when obfuscating.
+	Air (0) is NOT recommended to be in here as it can cause client-side lags because of the rendering.
 	
 	DarknessObfuscateBlocks:
-	Blocks to obfuscate by darkness (light level of 0)
+	Blocks to obfuscate when light level is 0
 	This is independant of ObfuscateBlocks.
-	
-	LightEmissionBlocks:
-	Blocks that emits light.
-	This will be used for Darkness Obfuscated blocks to come back.
 	
 	TransparentBlocks:
 	Blocks to be taken as transparent when checked.
 	Air (0) is taken into account automatically, no need to add it manually.
-```
-
-## Default Configuration:
-```
-Integers:
-    EngineMode: 2
-    InitialRadius: 1
-    UpdateRadius: 2
-    ProcessingThreads: 1
-Booleans:
-    Enabled: true
-    UpdateOnPhysics: true
-    DarknessHideBlocks: true
-    UpdateOnDamage: true
-    UpdateOnExplosion: true
-    NoObfuscationForPermission: true
-    NoObfuscationForOps: true
-    UpdateOnBreak: true
-Lists:
-    ObfuscateBlocks:
-    - 14
-    - 15
-    - 16
-    - 21
-    - 54
-    - 56
-    - 73
-    - 74
-    RandomBlocks:
-    - 14
-    - 15
-    - 16
-    - 21
-    - 56
-    - 73
-    DarknessObfuscateBlocks:
-    - 48
-    - 52
-    LightEmissionBlocks:
-    - 10
-    - 11
-    - 50
-    - 51
-    - 62
-    - 74
-    - 76
-    - 89
-    - 90
-    - 91
-    - 94
-    TransparentBlocks:
-    - 6
-    - 8
-    - 9
-    - 10
-    - 11
-    - 18
-    - 20
-    - 26
-    - 27
-    - 28
-    - 30
-    - 31
-    - 32
-    - 34
-    - 37
-    - 38
-    - 39
-    - 40
-    - 44
-    - 50
-    - 51
-    - 52
-    - 53
-    - 54
-    - 55
-    - 59
-    - 63
-    - 64
-    - 65
-    - 66
-    - 67
-    - 68
-    - 69
-    - 70
-    - 71
-    - 72
-    - 75
-    - 76
-    - 77
-    - 78
-    - 79
-    - 81
-    - 83
-    - 85
-    - 90
-    - 92
-    - 93
-    - 94
-    - 96
-    - 101
-    - 102
-    - 104
-    - 105
-    - 106
-    - 107
-    - 108
-    - 109
-    - 111
-    - 113
-    - 114
-    - 115
-```
+	
+	DisabledWorlds:
+	Worlds that shouldn't have obfuscation.
