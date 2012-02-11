@@ -1,4 +1,4 @@
-### Version 1.3.5
+### Version 1.3.6
 * Fixed Metrics add-on error on startup.
 
 ### Version 1.3.5
