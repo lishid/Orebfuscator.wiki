@@ -1,18 +1,19 @@
 Many people have pointed out that this plugin is just copy of TyrOvC's Ore To Client(OTC) Obfuscation
 Here's a few problems with OTC that led me to make this project.
 
-1. Spout non compatible: Although it says spout compatible, it is not updated for latest CraftBukkit
+1. Spout non compatible: Although it says spout compatible, it was not updated for latest CraftBukkit
 My plugin can both run on Spout or without Spout
 
 2. Modify CraftBukkit.jar: Not a good idea
-My plugin took the Spout way and use extensive overriding to replace methods in CraftBukkit.
+My plugin use extensive overriding in order to access core CraftBukkit methods instead of making modifications to its code.
 This result in YOU not needing to modify CraftBukkit every time.
 
 3. CPU intensive: OTC used a lot of CPU and sometimes cause lag
-My plugin is a complete self-written new algorithm that I have optimized (not fully yet)
+My plugin is a complete self-written new algorithm that I have optimized
+My plugin is multi-threaded, so lag is not an issue
 
-4. Config wasn't working: I have experienced config problems in many occasions
-My plugin is using the newest Configuration provided by Bukkit, very easy to use.
+4. Config wasn't working: I have config problems in many occasions
+My plugin has many configuration options that are explained in detail ([[Configuration]])
 
 5. Engine modes are a mess: Some engine modes have more layers than others, etc
 My plugin have 2 simple engine modes for now, all the other variables are put in the config to be customizable
