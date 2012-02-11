@@ -4,7 +4,7 @@ It modifies data that are sent to clients to hide blocks of your choice, such as
 
 It does not manipulate blocks in the world file, thus is safe to use.
 
-# ChunkScrambler #
+### ChunkScrambler
 
 ChunkScrambler is integrated in Orebfuscator.
 
@@ -14,7 +14,7 @@ This is used because X-RAY hackers can easily generate a SSP world with the serv
 
 THIS ONLY WORKS WHEN NEW CHUNKS ARE FRESHLY GENERATED.
 
-# Features #
+# Features
 * Advanced algorithm that hides ore, chest and and anything you specify in the configuration.
 * Spout and NoLagg compatible.
 * Easy to install.
@@ -24,7 +24,7 @@ THIS ONLY WORKS WHEN NEW CHUNKS ARE FRESHLY GENERATED.
 * Effective versus x-ray texture pack. (extra configuration required)
 * Integrated ChunkScrambler, making x-ray completely impossible.
 
-# Navigation #
+# Navigation
 
 * [[Configuration]]
 * [[Commands]]
