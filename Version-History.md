@@ -1,3 +1,6 @@
+### Version 1.3.7
+* Fixed Spout multi-threading related wrong chunk being sent.
+
 ### Version 1.3.6
 * Fixed Metrics add-on error on startup.
 
