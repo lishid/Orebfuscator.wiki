@@ -1,3 +1,6 @@
+### Version 1.3.8
+* Fixed caching problem.
+
 ### Version 1.3.7
 * Fixed Spout multi-threading related wrong chunk being sent.
 
