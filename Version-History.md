@@ -1,3 +1,8 @@
+### Version 1.3.9
+* Changed getPlayers() to be more efficient.
+* Calculate updates using chunks instead of locations.
+* Alerts when orebfuscator is bypassed.
+
 ### Version 1.3.8
 * Fixed caching problem.
 
