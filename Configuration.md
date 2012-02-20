@@ -24,4 +24,29 @@ ChunkScrambler should always be enabled if you want to fully prevent x-ray hacki
 
 ## Resource point of view
 
-###
+### CPU
+
+Obfuscating blocks is a CPU intensive work. There are many many blocks to be checked before a chunk is successfully obfuscated and sent to the client. A few variables play key roles in the calculation of the chunks:
+
+* EngineMode: Mode 1 uses slightly less CPU than Mode 2
+* InitialRadius: The more this value is, the more calculation will be done. (larger = more CPU)
+* DarknessHideBlocks: This take extra processing to determine if a block in the darkness (light level 0) should be hidden. Disabling this might reduce CPU load
+* ProcessingThreads: This value determines how the distribution of processing is done. It may increase CPU load, but results in clients getting their chunks faster
+* UseCache: Caching is done so that chunks don't need to be calculated twice if there are no changes to them. This might take some disk read/write, but results in less CPU load. The effects of this is more significant if the previous options are taking much CPU
+
+### Memory
+
+From a memory point of view, Orebfuscator does take more memory. Because a copy of the chunk's data needs to be kept during the calculations, more and more memory gets allocated until Java decides to clear them. This should usually result in clearing nearly all the memory that Orebfuscator has used up, but sometimes, Java gets lazy and waits until the very last moment to clear the memory. 
+
+To learn more about Java garbage collection, please read:
+http://javarevisited.blogspot.com/2011/04/garbage-collection-in-java.html
+
+More specifically, read the "Types of Garbage Collector in Java" section, which teaches different types of Garbage collection. You can try adding "-XX:+UseParallelGC" OR "-XX:+UseConcMarkSweepGC" (not both) to the command line of the server startup script if you are experiencing OutOfMemoryException.
+
+### Network
+
+Network bandwidth is sometimes limited. 
+
+Orebfuscator will use more bandwidth for sure, since block updates are sent more often than normally needed in order to reveal the correct blocks. These updates can be controlled with the options "UpdateOnXXX" in the configuration file.
+
+EngineMode 2 will consume more bandwidth than EngineMode 1 because the Compression done on chunks is less efficient before sending the chunk's data to the client. Since stone has been randomized with ores, there are less regularity in the data, and thus compressing it will be less efficient, resulting in a larger packet being sent.
