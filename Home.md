@@ -22,7 +22,7 @@ More information: [[ChunkScrambler]]
 
 # Navigation
 
-* [[Configuration]]
+* [[Configuration File]]
 * [[Commands]]
 * [[Permissions]]
 * [[Version History]]
