@@ -22,6 +22,7 @@ More information: [[ChunkScrambler]]
 
 # Navigation
 
+* [[FAQ]]
 * [[How to properly configure Orebfuscator]]
 * [[Configuration File]]
 * [[Commands]]
