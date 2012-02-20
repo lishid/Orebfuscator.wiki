@@ -26,10 +26,11 @@ ChunkScrambler should always be enabled if you want to fully prevent x-ray hacki
 
 ### CPU
 
-Obfuscating blocks is a CPU intensive work. There are many many blocks to be checked before a chunk is successfully obfuscated and sent to the client. A few variables play key roles in the calculation of the chunks:
+Obfuscating blocks is a CPU intensive work. There are many many blocks to be checked before a chunk is successfully obfuscated and sent to the client. A few variables play key roles in the calculation of the chunks(these are sorted from the most influential to the least):
 
-* EngineMode: Mode 1 uses slightly less CPU than Mode 2
+* View Distance: This is in the configuration of the server (server.properties), option "view-distance". The default value 10 means each player will receive d = 10 x 2 + 1 = 21, chunks = d x d = 21 x 21 = 441 chunks around him/her. This means that each player will need that many chunks to be processed when he logs in or gets teleported. Reducing view-distance can dramatically decrease the number of chunks that needs to be calculated. (minimum value: 3 => d=7, chunks=49 per player)
 * InitialRadius: The more this value is, the more calculation will be done. (larger = more CPU)
+* EngineMode: Mode 1 uses slightly less CPU than Mode 2
 * DarknessHideBlocks: This take extra processing to determine if a block in the darkness (light level 0) should be hidden. Disabling this might reduce CPU load
 * ProcessingThreads: This value determines how the distribution of processing is done. It may increase CPU load, but results in clients getting their chunks faster
 * UseCache: Caching is done so that chunks don't need to be calculated twice if there are no changes to them. This might take some disk read/write, but results in less CPU load. The effects of this is more significant if the previous options are taking much CPU
