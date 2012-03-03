@@ -1,4 +1,7 @@
-### Version 1.3.9
+### Version 1.4.1-beta
+* Testing new Anvil system.
+
+### Version 1.3.10
 * Updated to be compatible with R6.
 
 ### Version 1.3.9
