@@ -1,4 +1,7 @@
 ### Version 1.3.9
+* Updated to be compatible with R6
+
+### Version 1.3.9
 * Changed getPlayers() to be more efficient.
 * Calculate updates using chunks instead of locations.
 * Alerts when orebfuscator is bypassed.
