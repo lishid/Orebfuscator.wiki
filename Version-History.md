@@ -1,5 +1,5 @@
 ### Version 1.3.9
-* Updated to be compatible with R6
+* Updated to be compatible with R6.
 
 ### Version 1.3.9
 * Changed getPlayers() to be more efficient.
