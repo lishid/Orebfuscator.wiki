@@ -4,4 +4,4 @@
 * ProximityHider hides all chest, furnaces and blocks of your choice unless a player is near the block.
 
 ## Video
-{{#ev:youtube|T1JhZvprLiY|100|right|Video}}
+http://www.youtube.com/watch?v=T1JhZvprLiY
