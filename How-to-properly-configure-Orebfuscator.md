@@ -22,6 +22,10 @@ Using this kind of obfuscation, one should consider increasing the value of Upda
 
 ChunkScrambler should always be enabled if you want to fully prevent x-ray hacking. It changes location of ores so that it's not possible for hackers to predict their location based on the seed of the world.
 
+### [[ProximityHider]]
+
+ProximityHider works by hiding chests, furnaces and any block of your choice until players move around it.
+
 ## Resource point of view
 
 ### CPU
@@ -33,6 +37,7 @@ Obfuscating blocks is a CPU intensive work. There are many many blocks to be che
 * EngineMode: Mode 1 uses slightly less CPU than Mode 2
 * DarknessHideBlocks: This take extra processing to determine if a block in the darkness (light level 0) should be hidden. Disabling this might reduce CPU load
 * ProcessingThreads: This value determines how the distribution of processing is done. It may increase CPU load, but results in clients getting their chunks faster
+* ProximityHider: Uses some CPU every 0.5 seconds.
 * UseCache: Caching is done so that chunks don't need to be calculated twice if there are no changes to them. This might take some disk read/write, but results in less CPU load. The effects of this is more significant if the previous options are taking much CPU
 
 ### Memory
