@@ -1,3 +1,10 @@
+### Version 1.4.2
+* Updated Algorithms for Minecraft's new Anvil file system
+* Removed old permissions support
+* Added new ProximityHider feature
+* New spout compatibility
+* Fixed 1 block width line not being obfuscated occasionally
+
 ### Version 1.4.1-beta
 * Testing new Anvil system.
 
