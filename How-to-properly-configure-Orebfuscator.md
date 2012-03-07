@@ -18,6 +18,10 @@ The controversy here is that non-hacking players might have difficulty finding o
 
 Using this kind of obfuscation, one should consider increasing the value of UpdateRadius (to 3 or even 4) in order to reveal more blocks on hit. Beware that doing so might slightly increase bandwidth and processor usage.
 
+### DarknessObfuscate
+
+This feature obfuscates blocks that are in complete darkness (light level 0). By default, MossyCobblestone and Spawner blocks are obfuscated.
+
 ### [[ChunkScrambler]]
 
 ChunkScrambler should always be enabled if you want to fully prevent x-ray hacking. It changes location of ores so that it's not possible for hackers to predict their location based on the seed of the world.
