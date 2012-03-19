@@ -6,7 +6,7 @@ It does not manipulate blocks in the world file, thus is safe to use.
 
 ### ChunkScrambler
 
-ChunkScrambler is integrated in Orebfuscator.
+ChunkScrambler is removed since 1.4.2 as it's no longer needed.
 
 More information: [[ChunkScrambler]]
 
