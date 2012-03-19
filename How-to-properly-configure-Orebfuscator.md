@@ -22,10 +22,6 @@ Using this kind of obfuscation, one should consider increasing the value of Upda
 
 This feature obfuscates blocks that are in complete darkness (light level 0). By default, MossyCobblestone and Spawner blocks are obfuscated.
 
-### [[ChunkScrambler]]
-
-ChunkScrambler should always be enabled if you want to fully prevent x-ray hacking. It changes location of ores so that it's not possible for hackers to predict their location based on the seed of the world.
-
 ### [[ProximityHider]]
 
 ProximityHider works by hiding chests, furnaces and any block of your choice until players move around it.
