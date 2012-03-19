@@ -1,10 +1,10 @@
 ### Version 1.4.2
-* Updated Algorithms for Minecraft's new Anvil file system
-* Removed old permissions support
+* Updated Algorithms for Minecraft's new Anvil file system.
+* Removed old permissions support.
 * Removed ChunkScrambler since minecraft no longer gets the seed of the world.
-* Added new ProximityHider feature
-* New spout compatibility
-* Fixed 1 block width line not being obfuscated occasionally
+* Added new ProximityHider feature.
+* New spout compatibility.
+* Fixed 1 block width line not being obfuscated occasionally.
 
 ### Version 1.4.1-beta
 * Testing new Anvil system.
