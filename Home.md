@@ -10,6 +10,10 @@ ChunkScrambler is removed since 1.4.2 as it's no longer needed.
 
 More information: [[ChunkScrambler]]
 
+### [[ProximityHider]]
+
+ProximityHider works by hiding chests, furnaces and any block of your choice until players move around it.
+
 ## Features
 * Advanced algorithm that hides ore, chest and and anything you specify in the configuration.
 * Spout and NoLagg compatible.
