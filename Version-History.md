@@ -1,3 +1,6 @@
+### Version 1.4.3
+* Fix for ProximityHider off with caching on problems.
+
 ### Version 1.4.2
 * Updated Algorithms for Minecraft's new Anvil file system.
 * Removed old permissions support.
