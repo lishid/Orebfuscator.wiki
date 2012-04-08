@@ -7,9 +7,17 @@ A3. Orebfuscator fight x-ray in a way that efficiently prevents people from seei
 WARNING: Orebfuscator does NOT hide caves. It's technically impractical to do so (would take too much CPU).
 
 ### Q. java.lang.OutOfMemoryError: Java heap space
-A. Your server is low on memory for the number of players online. If you think your server should be able to handle it, ADD MORE MEMORY TO JAVA by adding the switch -Xmx#M or -Xmx#G (Replace # with desired number)
+A. Situation 1: Your server is very low on memory. ADD MORE MEMORY TO JAVA by adding the switch -Xmx#M or -Xmx#G (Replace # with desired number)
 
 ex: "java -Xmx4g -jar craftbukkit.jar" will set heap size to 4GB
+
+A. Situation 2: Your server has lots of memory but it still crashes with OutOfMemoryErrors:
+
+TRY THIS:
+
+You can try adding "-XX:+UseParallelGC" OR "-XX:+UseConcMarkSweepGC" (not both) to the command line of the server startup script if you are experiencing OutOfMemoryException.
+
+This changes how Java free memory and allows memory to be freed more often in some cases, resolving is less crashes.
 
 Read more about memory issues and how to solve them at [[How to properly configure Orebfuscator]]
 
