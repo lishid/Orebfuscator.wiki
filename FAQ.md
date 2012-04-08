@@ -17,7 +17,7 @@ TRY THIS:
 
 You can try adding "-XX:+UseParallelGC" OR "-XX:+UseConcMarkSweepGC" (not both) to the command line of the server startup script if you are experiencing OutOfMemoryException.
 
-This changes how Java free memory and allows memory to be freed more often in some cases, resolving is less crashes.
+This changes how Java free memory and allows memory to be freed more often in some cases.
 
 Read more about memory issues and how to solve them at [[How to properly configure Orebfuscator]]
 
