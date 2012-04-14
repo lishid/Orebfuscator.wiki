@@ -7,7 +7,7 @@
 
 * UseProximityHider turns ProximityHider On and Off
 * ProximityHiderBlocks is a list of blocks to be hidden based on proximity
-* UseStoneForProximityHider uses stone for ProximityHider instead of using random ore.
+* UseSpecialBlockForProximityHider uses a block of your choice (from ProximityHiderID) for ProximityHider instead of using random ore or stone as specified by the EngineMode.
 
 ## Video
 http://www.youtube.com/watch?v=T1JhZvprLiY
