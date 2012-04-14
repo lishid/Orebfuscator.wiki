@@ -26,9 +26,17 @@ Integers:
 	Number of files open for caching
 	Default: 64
 	
-	Seed:
-	Seed used for [[ChunkScrambler]] when generating ores
-	Default: A random value
+	ProximityHiderDistance:
+	Distance used to show blocks hidden by ProximityHider
+	Default: 8
+	
+	ProximityHiderID:
+	Block ID used for ProximityHider
+	Default: 0 (air)
+	
+	ProximityHiderEnd:
+	ProximityHider will not affect blocks above this y coordinate
+	Default: 255
 
 Booleans:
 
@@ -41,8 +49,11 @@ Booleans:
 	UseCache:
 	Use a caching system to reduce CPU load.
 	
-	UseChunkScrambler:
-	Enable integrated [[ChunkScrambler]]
+	UseProximityHider:
+	Use [[ProximityHider]].
+	
+	UseSpecialBlockForProximityHider:
+	Use the block ID from ProximityHiderID instead of from the Engine (stone for Engine 1 and random block for Engine 2).
 	
 	DarknessHideBlocks:
 	Hide blocks from DarknessObfuscateBlocks when light level is 0
@@ -86,8 +97,8 @@ Lists:
 	Blocks to obfuscate when light level is 0
 	This is independant of ObfuscateBlocks.
 	
-	TransparentBlocks:
-	Blocks to be taken as transparent when checked.
+	ProximityHiderBlocks:
+	Blocks to hide for ProximityHider.
 	Air (0) is taken into account automatically, no need to add it manually.
 	
 	DisabledWorlds:
