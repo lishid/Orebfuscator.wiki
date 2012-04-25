@@ -1,3 +1,7 @@
+### Version 1.4.4
+* Minor bugfixes for cross-thread access caused crashes.
+* Add a fix for RC1.2 crash.
+
 ### Version 1.4.3
 * Fix for ProximityHider off with caching on problems.
 
