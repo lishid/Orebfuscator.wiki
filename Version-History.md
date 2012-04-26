@@ -1,3 +1,7 @@
+### Version 1.4.5
+* Fix for ProximityHider NullPointerException.
+* Fix for /chunk command being run from console.
+
 ### Version 1.4.4
 * Minor bugfixes for cross-thread access caused crashes.
 * Add a fix for RC1.2 crash.
