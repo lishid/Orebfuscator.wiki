@@ -1,6 +1,5 @@
-### Version 1.4.5
-* Fix for ProximityHider NullPointerException.
-* Fix for /chunk command being run from console.
+### Version 1.4.6
+* ProximityHider now hides all non-obfuscated blocks that is exposed to caves. Useful against cave-finder to find ores.
 
 ### Version 1.4.4
 * Minor bugfixes for cross-thread access caused crashes.
