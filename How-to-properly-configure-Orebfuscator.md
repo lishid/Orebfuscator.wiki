@@ -10,13 +10,18 @@ Both engine mode 1 and 2 can be used to prevent this kind of hacking.
 
 ### Texture-pack/see-through X-RAY
 
-There is one way to prevent this kind of hacking with the plugin.
+ProximityHider now hides all non-obfuscated blocks that is exposed to caves. Useful against cave-finder to find ores.
+Turn "ProximityHiderIncludesExposedBlocks" to true in the config and you're all set!
 
+These following paragraphs explain the OLD and INEFFICIENT way of preventing cave-finder/texture-xray
+
+```
 By using EngineMode 1 and InitialRadius 0, all ore, exposed or not, will be hidden no matter what. They are only revealed when a player touch them. This ensure that any ore will show up as stone unless the player actually hits it.
 
 The controversy here is that non-hacking players might have difficulty finding ore since they are changed to stone even if exposed. Server admins are to instruct players to 'hit' the stone, and ores around the said block will be revealed.
 
 Using this kind of obfuscation, one should consider increasing the value of UpdateRadius (to 3 or even 4) in order to reveal more blocks on hit. Beware that doing so might slightly increase bandwidth and processor usage.
+```
 
 ### DarknessObfuscate
 
