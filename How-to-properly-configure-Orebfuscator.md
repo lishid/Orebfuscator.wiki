@@ -11,7 +11,8 @@ Both engine mode 1 and 2 can be used to prevent this kind of hacking.
 ### Texture-pack/see-through X-RAY
 
 ProximityHider now hides all non-obfuscated blocks that is exposed to caves. Useful against cave-finder to find ores.
-Turn "ProximityHiderIncludesExposedBlocks" to true in the config and you're all set!
+
+Turn "ProximityHiderIncludesExposedBlocks" and "UseProximityHider" to true in the config and you're all set!
 
 These following paragraphs explain the OLD and INEFFICIENT way of preventing cave-finder/texture-xray
 
