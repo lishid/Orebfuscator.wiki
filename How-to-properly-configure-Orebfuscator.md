@@ -26,6 +26,8 @@ This feature obfuscates blocks that are in complete darkness (light level 0). By
 
 ProximityHider works by hiding chests, furnaces and any block of your choice until players move around it.
 
+ProximityHider now hides all non-obfuscated blocks that is exposed to caves. Useful against cave-finder to find ores.
+
 ## Resource point of view
 
 ### CPU
