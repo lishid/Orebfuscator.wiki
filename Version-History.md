@@ -1,3 +1,6 @@
+### Version 1.4.7
+* Attempt to fix lag for previous version.
+
 ### Version 1.4.6
 * ProximityHider now hides all non-obfuscated blocks that is exposed to caves. Useful against cave-finder to find ores.
 
