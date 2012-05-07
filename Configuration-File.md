@@ -37,10 +37,6 @@ Integers:
 	ProximityHiderEnd:
 	ProximityHider will not affect blocks above this y coordinate
 	Default: 255
-	
-	ProximityHiderIncludesExposedBlocks:
-	ProximityHider will hide all exposed ores until a player is near. Useful against cave-finder to find ores.
-	Default: 255
 
 Booleans:
 
