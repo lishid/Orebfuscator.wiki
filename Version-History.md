@@ -1,3 +1,9 @@
+### Version 1.4.8
+* Removed Cache file read/write errors.
+* Removed experimental feature from 1.4.6 and 1.4.7 which caused major lag.
+* Fixed the /reload nag
+* Other minor bugfixes for unexpected exceptions.
+
 ### Version 1.4.7
 * Attempt to fix lag for previous version.
 
