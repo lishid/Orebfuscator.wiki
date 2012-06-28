@@ -1,3 +1,7 @@
+### Version 1.4.9
+* [Default]Added 4(cobblestone) to RandomBlocks, in an attempt to lag x-ray hackers.
+* [Default]Added 56(Diamond ore) to ProximityHiderBlocks, which means Orebfuscator will ALSO hide exposed diamond ores until the player comes to a close proximity.
+
 ### Version 1.4.8
 * Removed Cache file read/write errors.
 * Removed experimental feature from 1.4.6 and 1.4.7 which caused major lag.
