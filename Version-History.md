@@ -1,5 +1,5 @@
 ### Version 1.4.9
-* [Default]Added 4(cobblestone) to RandomBlocks, in an attempt to lag x-ray hackers.
+* [Default]Added 4(Cobblestone) 46(TNT) 49(Obsidian) 82(Clay block) to RandomBlocks, in an attempt to lag x-ray hackers.
 * [Default]Added 56(Diamond ore) to ProximityHiderBlocks, which means Orebfuscator will ALSO hide exposed diamond ores until the player comes to a close proximity.
 
 ### Version 1.4.8
