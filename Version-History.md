@@ -1,3 +1,6 @@
+### Version 1.5.1
+* Attempt to fix lag with ProximityHider caused by 1.5.0.
+
 ### Version 1.5.0
 * Cache folder path is now configurable! It's either relative to the running directory or an absolute directory.
 
