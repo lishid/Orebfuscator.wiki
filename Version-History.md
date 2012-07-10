@@ -1,3 +1,6 @@
+### Version 1.5.2
+* Fixed ProximityHider causing chest/furnace/workbench to become stone or air until clicked.
+
 ### Version 1.5.1
 * Attempt to fix lag with ProximityHider caused by 1.5.0.
 
