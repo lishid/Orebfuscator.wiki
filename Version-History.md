@@ -1,5 +1,5 @@
 ### Version 1.5.3
-* Fix a critical bug where in rare cases some chunks have ALL visible blocks shown as ore.
+* Fix a critical bug where in rare cases some chunks have a lot of visible blocks shown as ore.
 
 ### Version 1.5.2
 * Fixed ProximityHider causing chest/furnace/workbench to become stone or air until clicked.
