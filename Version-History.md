@@ -1,3 +1,6 @@
+### Version 1.5.4
+* New feature! Anti Freecam and Anti Texture Pack! Finally!
+
 ### Version 1.5.3
 * Fix a critical bug where in rare cases some chunks have a lot of visible blocks shown as ore.
 
