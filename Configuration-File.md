@@ -55,6 +55,12 @@ Booleans:
 	UseSpecialBlockForProximityHider:
 	Use the block ID from ProximityHiderID instead of from the Engine (stone for Engine 1 and random block for Engine 2).
 	
+	LoginNotification:
+	Notifies OP and players with permissions that Orebfuscator is disabled for them.
+	
+	AntiTexturePackAndFreecam:
+	Protection against x-ray texture packs and freecam.
+	
 	DarknessHideBlocks:
 	Hide blocks from DarknessObfuscateBlocks when light level is 0
 	
