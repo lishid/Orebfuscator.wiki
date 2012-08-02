@@ -1,3 +1,13 @@
+### Version 1.5.5-beta
+* Fixed ProximityHiderEnd not working.
+* Fixed ProximityHider causing ConcurrentModificationsException.
+* DarknessObfuscate now only works on Chests and Monster Spawner.
+* Anti-hit-each-block xray hack.
+* Reorganized code.
+* Removed obsolete code, resulting in much smaller package size.
+* Changed the way configuration interprets integer lists.
+* Removed verbose mode.
+
 ### Version 1.5.4
 * New feature! Anti Freecam and Anti Texture Pack! Finally!
 
