@@ -1,3 +1,7 @@
+### Version 1.5.8
+* Emergency fix, fixed client-side graphical lag caused by having too many air blocks. 
+* This fix allows servers to re-enable AntiTexturePackAndFreecam without players with low-end computers suffering lag.
+
 ### Version 1.5.7
 * Updated to MC1.3.1. No longer works with 1.2.5.
 * Fixed ProximityHiderEnd not working.
