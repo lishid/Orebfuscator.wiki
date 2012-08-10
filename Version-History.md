@@ -1,3 +1,8 @@
+### Version 1.5.9
+* Now clears the cache upon installation since config change affects cache.
+* Fixed Stream Closed errors.
+* Attempt to fix Read Timed out problems.
+
 ### Version 1.5.8
 * Emergency fix, fixed client-side graphical lag caused by having too many air blocks. 
 * This fix allows servers to re-enable AntiTexturePackAndFreecam without players with low-end computers suffering lag.
