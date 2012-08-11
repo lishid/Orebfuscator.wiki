@@ -1,3 +1,6 @@
+### Version 1.5.13
+* Fixed chunk queue order not being respected.
+
 ### Version 1.5.12
 * Fixed first chunk (the one the player is standing on) not being sent first.
 
