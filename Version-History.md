@@ -1,4 +1,7 @@
 ### Version 1.5.11
+* Fixed first chunk (the one the player is standing on) not being sent first.
+
+### Version 1.5.11
 Fixed the following permanently
 * disconnect.overflowing.
 * Read Timed Out.
