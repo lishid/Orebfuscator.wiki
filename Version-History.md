@@ -1,3 +1,10 @@
+### Version 1.5.11
+Fixed the following permanently
+* disconnect.overflowing.
+* Read Timed Out.
+* Extreme network bandwidth consumption.
+* Blocks more than 127 not being recognized.
+
 ### Version 1.5.10
 * Added deadlock prevention system that should fix Read Timed Out problems and server freezes.
 
