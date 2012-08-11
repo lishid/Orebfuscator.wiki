@@ -37,6 +37,14 @@ Integers:
 	ProximityHiderEnd:
 	ProximityHider will not affect blocks above this y coordinate
 	Default: 255
+	
+	AirGeneratorMaxChance:
+	Chance that the AntiTexturePackAndFreecam feature generates an air block
+	Default: 43
+	
+	OrebfuscatorPriority:
+	Orebfuscator thread's priority, 0=LOW, 1=NORMAL, 2=HIGH
+	Default: 0
 
 Booleans:
 
@@ -64,20 +72,8 @@ Booleans:
 	DarknessHideBlocks:
 	Hide blocks from DarknessObfuscateBlocks when light level is 0
 	
-	UpdateOnBreak:
-	Update nearby blocks when a block is broken
-	
 	UpdateOnDamage:
 	Update nearby blocks when a block is damaged
-	
-	UpdateOnPhysics:
-	Update nearby blocks when a sand/gravel falls
-	
-	UpdateOnExplosion:
-	Update nearby blocks when a creeper explode
-	
-	UpdateOnHoe:
-	Update nearby blocks when a dirt/grass becomes farmland
 	
 	NoObfuscationForOps:
 	Ops have permission to see the real world
@@ -85,27 +81,17 @@ Booleans:
 	NoObfuscationForPermission:
 	Permissions node owners have permission to see the real world
 	
-	VerboseMode:
-	Outputs lots of information useful for debugging on test servers.
-
 
 Lists:
-
 	ObfuscateBlocks:
 	Blocks to obfuscate. Put ores and chest here.
 	
 	RandomBlocks:
 	Used when EngineMode is 2
 	List of blocks used to randomly replace target blocks with when obfuscating.
-	Air (0) is NOT recommended to be in here as it can cause client-side lags because of the rendering.
-	
-	DarknessObfuscateBlocks:
-	Blocks to obfuscate when light level is 0
-	This is independant of ObfuscateBlocks.
 	
 	ProximityHiderBlocks:
 	Blocks to hide for ProximityHider.
-	Air (0) is taken into account automatically, no need to add it manually.
 	
 	DisabledWorlds:
 	Worlds that shouldn't have obfuscation.
