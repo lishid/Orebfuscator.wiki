@@ -1,3 +1,6 @@
+### Version 1.5.14
+* Reverted some changes to 1.5.11.
+
 ### Version 1.5.13
 * Fixed chunk queue order not being respected.
 
