@@ -1,3 +1,8 @@
+### Version 1.5.15
+* Renamed package for NSHProxy.
+* Added debug for cache.
+* Compatible with 1.3.1-R2.0.
+
 ### Version 1.5.14
 * Reverted some changes to 1.5.11.
 
