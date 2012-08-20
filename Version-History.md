@@ -1,5 +1,8 @@
+### Version 1.5.17
+* Fix 'chunks' field not found, again.
+
 ### Version 1.5.16
-* Fix 'chunks'  field not found.
+* Fix 'chunks' field not found.
 
 ### Version 1.5.15
 * Renamed package for NSHProxy.
