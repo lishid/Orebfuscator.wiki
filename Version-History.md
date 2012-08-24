@@ -1,3 +1,7 @@
+### Version 1.5.18
+* Fix Out Of Memory problems.
+* Fix Cache not being saved.
+
 ### Version 1.5.17
 * Fix 'chunks' field not found, again.
 
