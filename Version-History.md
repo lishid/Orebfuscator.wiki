@@ -1,3 +1,6 @@
+### Version 1.6.1
+* Fix Cache folder not being recognized.
+
 ### Version 1.5.18
 * Fix Out Of Memory problems.
 * Fix Cache not being saved.
