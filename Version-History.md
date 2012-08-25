@@ -1,3 +1,6 @@
+### Version 1.6.2
+* Fix IndexOutOfBound problems with weird chunks.
+
 ### Version 1.6.1
 * Fix Cache folder not being recognized.
 
