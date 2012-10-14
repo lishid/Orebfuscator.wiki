@@ -1,3 +1,7 @@
+### Version 1.6.3
+* Added ProtocolLib which makes packet interception MUCH easier
+* Added fix for orebfuscator-bypass on recent hacking clients
+
 ### Version 1.6.2
 * Fix IndexOutOfBound problems with weird chunks.
 
