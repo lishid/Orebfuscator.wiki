@@ -1,3 +1,6 @@
+### Version 1.6.4
+* Updated to work ONLY with 1.4+
+
 ### Version 1.6.3
 * Added ProtocolLib which makes packet interception MUCH easier
 * Added fix for orebfuscator-bypass on recent hacking clients
