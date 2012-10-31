@@ -1,3 +1,6 @@
+### Version 1.6.5
+* Fixed all cache related errors.
+
 ### Version 1.6.4
 * Updated to work ONLY with 1.4+
 
