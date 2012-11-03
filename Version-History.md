@@ -1,3 +1,6 @@
+### Version 1.6.6
+* Minor Bugfixes
+
 ### Version 1.6.5
 * Fixed all cache related errors.
 
