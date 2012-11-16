@@ -1,3 +1,6 @@
+### Version 1.6.13
+* Fixed "Unable to locate Sign" problem with a stylish bypass. Will be removed when Minecraft patch it in their client.
+
 ### Version 1.6.10
 * Updated for MC 1.4.4+
 * Fixed ProximityHider not working well.
