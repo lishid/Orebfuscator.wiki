@@ -1,3 +1,11 @@
+### Version 1.7.1
+* Updated for CB 1.4.5.
+* Fixed all Bandwidth problems.
+* Fixed Chunk holes.
+* Fixed signs text not showing.
+* Fixed head blocks not showing correctly.
+* Fixed newly generated chunks being unobfuscated.
+
 ### Version 1.6.13
 * Fixed "Unable to locate Sign" problem with a stylish bypass. Will be removed when Minecraft patch it in their client.
 
