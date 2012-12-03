@@ -1,3 +1,6 @@
+### Version 1.7.3
+* Optimized chunk sending into the Network queue.
+
 ### Version 1.7.2
 * Fixed newly generated chunks being unobfuscated.
 
