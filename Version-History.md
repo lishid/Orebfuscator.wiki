@@ -1,4 +1,4 @@
-### Version 1.7.4
+### Version 1.7.4/1.7.5
 * Using a completely new algorithm for sending chunks. This algorithm taps into the player's sending queue and moves all the processing out of the main thread and the network thread, including the compressing method. Now, nothing should impact server performance in terms of TPS (Ticks per second).
 * Memory usage is optimized and it should now use much less memory than the early 1.7 versions.
 
