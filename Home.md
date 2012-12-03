@@ -1,14 +1,8 @@
-This plugin is used to counter X-Ray Client mods.
+Orebfuscator Anti Xray
 
-It modifies data that are sent to clients to hide blocks of your choice, such as Ore, chests, dungeons, etc.
+This plugin modifies packets that are sent to clients to hide blocks of interest from xray hackers.
 
-It does not manipulate blocks in the world file, thus is safe to use.
-
-### ChunkScrambler
-
-ChunkScrambler is removed since 1.4.2 as it's no longer needed.
-
-More information: [[ChunkScrambler]]
+It does NOT manipulate actual blocks in the world, but the copy that is sent to players, thus is safe to use.
 
 ### [[ProximityHider]]
 
@@ -16,13 +10,10 @@ ProximityHider works by hiding chests, furnaces and any block of your choice unt
 
 ## Features
 * Advanced algorithm that hides ore, chest and and anything you specify in the configuration.
-* Spout and NoLagg compatible.
 * Easy to install.
 * Customize what you want to hide.
 * Hide blocks based on light level (blocks in complete darkness)
-* 2 different modes.
-* Effective versus x-ray texture pack. (extra configuration required)
-* Integrated ChunkScrambler, making x-ray completely impossible.
+* Effective versus x-ray texture pack.
 
 # Navigation
 
