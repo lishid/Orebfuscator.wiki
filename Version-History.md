@@ -1,3 +1,7 @@
+### Version 1.7.9
+* Fixed cache not working.
+* Optimized cache to work even better, and not re-cache chunks that have small changes such as water flowing and grass growing.
+
 ### Version 1.7.8
 * Removed ProximityHider as it was too intensive for servers.
 * Prepared code to accept the incoming massive CraftBukkit internal change.
