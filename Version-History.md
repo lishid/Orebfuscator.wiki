@@ -1,7 +1,8 @@
 ### Version 1.7.8
 * Removed ProximityHider as it was too intensive for servers.
 * Prepared code to accept the incoming massive CraftBukkit internal change.
-* Now compatible with CB1.4.2 up to CB1.4.5
+* Now compatible with CB1.4.2 up to CB1.4.5.
+* Added Auto-Updater.
 
 ### Version 1.7.6
 * Fixed a Memory leak caused by the fix for memory issue.
