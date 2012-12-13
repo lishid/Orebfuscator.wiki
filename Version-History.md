@@ -1,5 +1,10 @@
+### Version 1.7.8
+* Removed ProximityHider as it was too intensive for servers.
+* Prepared code to accept the incoming massive CraftBukkit internal change.
+* Now compatible with CB1.4.2 up to CB1.4.5
+
 ### Version 1.7.6
-* Fixed a Memory leak caused by a fix in Memory... LOL sorry.
+* Fixed a Memory leak caused by the fix for memory issue.
 
 ### Version 1.7.5
 * Using a completely new algorithm for sending chunks. This algorithm taps into the player's sending queue and moves all the processing out of the main thread and the network thread, including the compressing method. Now, nothing should impact server performance in terms of TPS (Ticks per second).
