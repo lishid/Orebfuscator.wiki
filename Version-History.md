@@ -1,3 +1,7 @@
+### Version 1.8.0
+* ReAdded DarknessBlocks to customize blocks for DarknessHide.
+* Fixed AntiFreecamAndTexturePack not working.
+
 ### Version 1.7.9
 * Fixed cache not working.
 * Optimized cache to work even better, and not re-cache chunks that have small changes such as water flowing and grass growing.
