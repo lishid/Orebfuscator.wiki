@@ -1,6 +1,5 @@
-### Version 1.8.0
-* ReAdded DarknessBlocks to customize blocks for DarknessHide.
-* Fixed AntiFreecamAndTexturePack not working.
+### Version 1.8.1
+* Updated for MC 1.4.6.
 
 ### Version 1.7.9
 * Fixed cache not working.
