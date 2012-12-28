@@ -1,3 +1,6 @@
+###Version 1.8.2
+*Fixed Anti-Orebfuscator exploit.
+
 ### Version 1.8.1
 * Updated for MC 1.4.6.
 
