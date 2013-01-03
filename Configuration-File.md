@@ -9,7 +9,7 @@ Integers:
 	InitialRadius:
 	Radius to search for transparent blocks when the initial chunks are sent.
 	Default: 1
-	Recommended: less than 4
+	Recommended: less than 3
 	
 	UpdateRadius:
 	This value determines how many blocks within a certain radius will be revealed when a block change.
@@ -19,22 +19,22 @@ Integers:
 	
 	ProcessingThreads:
 	Number of threads used to obfuscate chunks.
-	Default: 1
+	Default: NumberOfCores-1
 	Recommended: anything from 1 to NumberOfCores-1
 	
 	MaxLoadedCacheFiles:
 	Number of files open for caching
 	Default: 64
 	
-	ProximityHiderDistance:
+	ProximityHiderDistance: (Currently unused)
 	Distance used to show blocks hidden by ProximityHider
 	Default: 8
 	
-	ProximityHiderID:
+	ProximityHiderID: (Currently unused)
 	Block ID used for ProximityHider
 	Default: 0 (air)
 	
-	ProximityHiderEnd:
+	ProximityHiderEnd: (Currently unused)
 	ProximityHider will not affect blocks above this y coordinate
 	Default: 255
 	
@@ -45,6 +45,11 @@ Integers:
 	OrebfuscatorPriority:
 	Orebfuscator thread's priority, 0=LOW, 1=NORMAL, 2=HIGH
 	Default: 0
+
+	CompressionLevel:
+	Threads sent to clients are compressed, 0=No Compression, 1=Minimal Compression, 9=Maximal Compression
+	Default: 1
+	Values: 0 - 9
 
 Booleans:
 
