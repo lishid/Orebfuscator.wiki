@@ -1,3 +1,8 @@
+###Version 1.8.3
+* Fixed Cache file not being released properly. Thanks to TnTBass for helping with the issue.
+* Fixed Compression taking enormous amounts of CPU. Thanks to archlinux for helping with the issue.
+* Compression is now configurable: Use a number between 0 and 9. (0=None, 1=Minimal, 9=Maximal)
+
 ###Version 1.8.2
 * Fixed Anti-Orebfuscator exploit.
 
