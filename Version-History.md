@@ -1,6 +1,8 @@
 ###Version 1.8.4
 * Fixed memory leak with CB 1.4.6-R0.2+
-* Fixed TPS lag caused by bad implementation of async queue
+* Fixed TPS lag caused by bad implementation of async queue.
+* Fixed updater throwing NullPointerException.
+* Slight optimization for ProximityHider distance check.
 
 ###Version 1.8.3
 * Fixed Cache file not being released properly. Thanks to TnTBass for helping with the issue.
