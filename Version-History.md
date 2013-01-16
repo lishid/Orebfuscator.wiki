@@ -1,3 +1,7 @@
+###Version 1.8.4
+* Fixed memory leak with CB 1.4.6-R0.2+
+* Fixed TPS lag caused by bad implementation of async queue
+
 ###Version 1.8.3
 * Fixed Cache file not being released properly. Thanks to TnTBass for helping with the issue.
 * Fixed Compression taking enormous amounts of CPU. Thanks to archlinux for helping with the issue.
