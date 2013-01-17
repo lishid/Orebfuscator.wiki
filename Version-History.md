@@ -1,3 +1,7 @@
+###Version 1.8.5
+* Updated for CB1.4.7.
+* Added commands for ProximityHider.
+
 ###Version 1.8.4
 * Fixed memory leak with CB 1.4.6-R0.2+
 * Fixed TPS lag caused by bad implementation of async queue.
