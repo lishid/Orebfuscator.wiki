@@ -1,3 +1,6 @@
+###Version 1.8.6
+* Fixed chunks not loading with Spigot's built-in orebfuscator.
+
 ###Version 1.8.5
 * Updated for CB1.4.7.
 * Added commands for ProximityHider.
