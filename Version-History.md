@@ -1,3 +1,8 @@
+###Version 1.8.7
+* Fixed memory leak caused by slow Minecraft queue.
+* Slight modifications to configuration internals.
+* Made anti-texturepack-and-freecam holes slightly bigger.
+
 ###Version 1.8.6
 * Fixed chunks not loading with Spigot's built-in orebfuscator.
 
