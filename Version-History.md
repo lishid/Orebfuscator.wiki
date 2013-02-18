@@ -1,3 +1,7 @@
+###Version 1.8.8
+* Fixed issue with concurrent queue.
+* Fixed issue with newer Spigot versions using Netty. Please download ProtocolLib with Spigot!
+
 ###Version 1.8.7
 * Fixed memory leak caused by slow Minecraft queue.
 * Slight modifications to configuration internals.
