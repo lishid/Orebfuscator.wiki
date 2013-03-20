@@ -1,3 +1,6 @@
+###Verdion 1.8.9
+* Update to MC1.5.
+
 ###Version 1.8.8
 * Fixed issue with concurrent queue.
 * Fixed issue with newer Spigot versions using Netty. Please download ProtocolLib with Spigot!
