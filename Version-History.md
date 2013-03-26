@@ -1,3 +1,6 @@
+###Verdion 1.9.2
+* Added Nether Obfuscation, enabled by default.
+
 ###Verdion 1.9.1
 * Fix potential Disconnected.Overflow.
 
