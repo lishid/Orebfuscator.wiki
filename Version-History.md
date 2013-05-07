@@ -1,13 +1,16 @@
-###Verdion 1.9.2
+###Version 1.9.3
+* Updated to CB1.5.2
+
+###Version 1.9.2
 * Added Nether Obfuscation, enabled by default.
 
-###Verdion 1.9.1
+###Version 1.9.1
 * Fix potential Disconnected.Overflow.
 
-###Verdion 1.9.0
+###Version 1.9.0
 * Update to MC1.5.1.
 
-###Verdion 1.8.9
+###Version 1.8.9
 * Update to MC1.5.
 
 ###Version 1.8.8
