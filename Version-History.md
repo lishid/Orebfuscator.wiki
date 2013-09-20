@@ -1,3 +1,6 @@
+###Version 1.9.7
+* Updated to CB1.6.4
+
 ###Version 1.9.6
 * Updated to CB1.6.2
 
