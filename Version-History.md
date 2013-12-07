@@ -1,3 +1,6 @@
+###Version 2.0.2
+* Fixed Spawners and other tile entity data not sent after ProximityHider reveals block.
+
 ###Version 2.0.1
 * Fixed bad compression error. Caused by CraftBukkit wrongly mapping e, buffer and inflatedBuffer in 1.7.2.
 
