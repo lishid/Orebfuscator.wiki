@@ -1,3 +1,6 @@
+###Version 2.0.3
+* Fixed concurrency issue.
+
 ###Version 2.0.2
 * Fixed Spawners and other tile entity data not sent after ProximityHider reveals block.
 
