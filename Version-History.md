@@ -1,3 +1,6 @@
+###Version 2.0.1
+* Fixed bad compression error. Caused by CraftBukkit wrongly mapping e, buffer and inflatedBuffer in 1.7.2.
+
 ###Version 2.0.0
 * Updated to CB1.7.2
 
