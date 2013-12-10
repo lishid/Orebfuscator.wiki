@@ -1,3 +1,6 @@
+###Version 2.0.4
+* Fixed updater and debug message issue.
+
 ###Version 2.0.3
 * Fixed concurrency issue.
 
