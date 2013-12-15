@@ -1,3 +1,6 @@
+###Version 2.0.5
+* Fixed chunk trees and other structures being cut when new chunks are generating.
+
 ###Version 2.0.4
 * Fixed updater and debug message issue.
 
