@@ -1,3 +1,9 @@
+###Version 2.0.7
+* Fixed stupid Spigot's "optimization" stepping on Orebfuscator's optimization.
+
+###Version 2.0.6
+* Fixed signs + ProximityHider sending "Sign not found at x, y, z" errors.
+
 ###Version 2.0.5
 * Fixed chunk trees and other structures being cut when new chunks are generating.
 
