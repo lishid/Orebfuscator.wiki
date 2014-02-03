@@ -1,3 +1,6 @@
+###Version 2.0.8
+* Fixed a bad refactor introduced in 2.0.6 causing tree leaves and other non-solid blocks to not show up.
+
 ###Version 2.0.7
 * Fixed stupid Spigot's "optimization" stepping on Orebfuscator's optimization.
 
