@@ -1,4 +1,7 @@
 ###Version 2.0.9
+* Should fix ConcurrentModificationsException this time.
+
+###Version 2.0.9
 * Fixed ConcurrentModificationsException.
 
 ###Version 2.0.8
