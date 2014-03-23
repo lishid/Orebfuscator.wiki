@@ -1,4 +1,7 @@
-###Version 2.0.9
+###Version 2.1.1
+* Update to MC1.7.5.
+
+###Version 2.1.0
 * Should fix ConcurrentModificationsException this time.
 
 ###Version 2.0.9
