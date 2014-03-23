@@ -1,3 +1,6 @@
+###Version 2.1.2
+* Fixed cast exception.
+
 ###Version 2.1.1
 * Update to CB1.7.5.
 
