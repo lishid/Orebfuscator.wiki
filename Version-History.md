@@ -1,3 +1,6 @@
+###Version 2.1.5
+* Fixed field rename "buffer" to "f".
+
 ###Version 2.1.4
 * Updated to CB1.7.10.
 * Removed metrics as the service is no longer available.
