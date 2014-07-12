@@ -1,3 +1,7 @@
+###Version 2.1.4
+* Updated to CB1.7.10.
+* Removed metrics as the service is no longer available.
+
 ###Version 2.1.3
 * Updated to CB1.7.8.
 
