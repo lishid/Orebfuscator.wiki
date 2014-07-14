@@ -1,5 +1,8 @@
+###Version 2.1.6
+* Fixed internal field rename again ("size" to "h").
+
 ###Version 2.1.5
-* Fixed field rename "buffer" to "f".
+* Fixed internal field rename ("buffer" to "f").
 
 ###Version 2.1.4
 * Updated to CB1.7.10.
