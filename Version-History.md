@@ -1,3 +1,6 @@
+###Version 2.1.7
+* Made TNT non-transparent.
+
 ###Version 2.1.6
 * Fixed internal field rename again ("size" to "h").
 
