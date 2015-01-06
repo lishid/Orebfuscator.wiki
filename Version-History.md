@@ -1,3 +1,9 @@
+###Version 3.0.1
+* Fixed event exceptions.
+
+###Version 3.0.0
+* Updated to MC1.8/MC1.8.1.
+
 ###Version 2.1.7
 * Made TNT non-transparent.
 
