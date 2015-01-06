@@ -1,3 +1,6 @@
+###Version 3.0.2
+* Fixed all blocks around gets detected as transparent blocks.
+
 ###Version 3.0.1
 * Fixed event exceptions.
 
