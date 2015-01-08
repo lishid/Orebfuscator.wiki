@@ -1,7 +1,10 @@
-####Version 3.0.3
+###Version 3.0.4
+* Fixed NPE on events, auto-disable Spigot built-in Orebfuscator.
+
+###Version 3.0.3
 * Removed updater, fixed ProtocolLib compatibility issue, fixed ProximityHider giving bad block meta.
 
-##Version 3.0.2
+###Version 3.0.2
 * Fixed all blocks around gets detected as transparent blocks.
 
 ###Version 3.0.1
