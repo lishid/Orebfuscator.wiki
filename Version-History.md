@@ -1,5 +1,5 @@
 ####Version 3.0.3
-* Removed updater, fixed ProtocolLib compatibility issue, fixed ProximityHider giving bad block meta
+* Removed updater, fixed ProtocolLib compatibility issue, fixed ProximityHider giving bad block meta.
 
 ##Version 3.0.2
 * Fixed all blocks around gets detected as transparent blocks.
