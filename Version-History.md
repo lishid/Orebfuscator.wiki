@@ -1,3 +1,6 @@
+###Version 3.0.5
+* Updated to MC1.8.3.
+
 ###Version 3.0.4
 * Fixed NPE on events, auto-disable Spigot built-in Orebfuscator.
 
