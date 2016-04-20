@@ -1,3 +1,7 @@
+###Version 4.0.3-alpha
+* Updated to MC1.9.
+* Auto-removal of orebfuscator cache when config is changed
+
 ###Version 3.0.5
 * Updated to MC1.8.3.
 
