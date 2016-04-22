@@ -26,17 +26,21 @@ Integers:
 	Number of files open for caching
 	Default: 64
 	
-	ProximityHiderDistance: (Currently unused)
+	ProximityHiderDistance:
 	Distance used to show blocks hidden by ProximityHider
 	Default: 8
 	
-	ProximityHiderID: (Currently unused)
+	ProximityHiderID:
 	Block ID used for ProximityHider
 	Default: 0 (air)
 	
-	ProximityHiderEnd: (Currently unused)
+	ProximityHiderEnd:
 	ProximityHider will not affect blocks above this y coordinate
 	Default: 255
+
+	UseSpecialBlockForProximityHider:
+	If true, ProximityHider will only use ProximityHiderID when hiding blocks. Otherwise, it will use the Engine Mode settings.
+	Default: true
 	
 	AirGeneratorMaxChance:
 	Chance that the AntiTexturePackAndFreecam feature generates an air block
