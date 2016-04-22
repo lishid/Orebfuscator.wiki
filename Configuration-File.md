@@ -38,10 +38,6 @@ Integers:
 	ProximityHider will not affect blocks above this y coordinate
 	Default: 255
 
-	UseSpecialBlockForProximityHider:
-	If true, ProximityHider will only use ProximityHiderID when hiding blocks. Otherwise, it will use the Engine Mode settings.
-	Default: true
-	
 	AirGeneratorMaxChance:
 	Chance that the AntiTexturePackAndFreecam feature generates an air block
 	Default: 43
