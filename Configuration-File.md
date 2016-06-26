@@ -17,11 +17,6 @@ Integers:
 	Default: 2
 	Recommended: 2-5
 	
-	ProcessingThreads:
-	Number of threads used to obfuscate chunks.
-	Default: NumberOfCores-1
-	Recommended: anything from 1 to NumberOfCores-1
-	
 	MaxLoadedCacheFiles:
 	Number of files open for caching
 	Default: 64
@@ -42,22 +37,10 @@ Integers:
 	Chance that the AntiTexturePackAndFreecam feature generates an air block
 	Default: 43
 	
-	OrebfuscatorPriority:
-	Orebfuscator thread's priority, 0=LOW, 1=NORMAL, 2=HIGH
-	Default: 0
-
-	CompressionLevel:
-	Threads sent to clients are compressed, 0=No Compression, 1=Minimal Compression, 9=Maximal Compression
-	Default: 1
-	Values: 0 - 9
-
 Booleans:
 
 	Enabled:
 	Whether to run obfuscation engines or not
-	
-	UpdateThread:
-	Use a separate thread to calculate the blocks to be sent for updates.
 	
 	UseCache:
 	Use a caching system to reduce CPU load.
@@ -85,7 +68,11 @@ Booleans:
 	
 	NoObfuscationForPermission:
 	Permissions node owners have permission to see the real world
-	
+
+	UseWorldsAsBlacklist:
+	When it has True value then Worlds list is treated as blacklist, i.e. listed worlds will not be obfuscated.
+	When it has False value then Worlds list is treated as whitelist, i.e. only listed worlds will be obfuscated.
+	Default: True
 
 Lists:
 	ObfuscateBlocks:
@@ -97,6 +84,17 @@ Lists:
 	
 	ProximityHiderBlocks:
 	Blocks to hide for ProximityHider.
+
+	TransparentBlocks:
+	Custom list of blocks which should be considered as transparent.
 	
-	DisabledWorlds:
-	Worlds that shouldn't have obfuscation.
+	NonTransparentBlocks:
+	Custom list of blocks which should be considered as non-transparent.
+
+	Worlds:
+	Worlds that will be either obfuscated or not obfuscated. Look at UseWorldsAsBlacklist's description for more info.
+
+Strings:
+
+	Relative path to the folder where cache files will be stored.
+	Default: orebfuscator_cache
