@@ -1,21 +1,21 @@
 ## Commands
 ```
            /ofc engine <1/2> - Set engine mode to 1 or 2
-           /ofc threads - Set number of processing threads allowed
-           /ofc updateradius - Set block update radius
-           /ofc initialradius - Set initial obfuscation radius
-           /ofc proximity [number] - Set ProximityHider distance
-           /ofc <enable/disable> - enable/disable ore obfuscation
-           /ofc <enable/disable> <updatebreak|updatedamage> - Change update triggers
-           /ofc <enable/disable> <updatephysics|updateexplosion> - Change update triggers
-           /ofc <enable/disable> <darknesshide> - no light obfuscate
-           /ofc <enable/disable> <op|perms> - op/permissions
-           /ofc <enable/disable> proximity - ProximityHider
-           /ofc <enable/disable> exposed - Hide Exposed blocks
-           /ofc  <enable/disable> cache - chunk caching
-           /ofc  <enable/disable> world <worldname> - per world Disable/Enable obfuscation
-           /ofc  clearcache - Clear all cache
-           /ofc reload - Reload from config file
-           /ofc status - Show status of Orebfuscator
+           /ofc initialradius [number] - Set Initial Radius
+           /ofc updateradius [number] - Set Update Radius
+           /ofc airgen [number] - Set AirGeneratorMaxChance value
+           /ofc <proximity|proximityhider> [number] - Set ProximityHiderDistance value
+           /ofc reload - Reload from config
+           /ofc status - Show plugin status
+           /ofc clearcache - Clear all cached chunks
+           /ofc <enable/disable> - Toggle plugin state
+           /ofc <enable/disable> darknesshide - Toggle Darkness obfuscation
+           /ofc <enable/disable> op - Toggle Ops No-Obfuscation
+           /ofc <enable/disable> <perms|permissions> - Toggle Permissions No-Obfuscation
+           /ofc <enable/disable> cache - Toggle cache usage
+           /ofc <enable/disable> axr - Toggle AntiTexturePackAndFreecam
+           /ofc <enable/disable> notification - Toggle Login Notification
+           /ofc <enable/disable> <worldname> - Toggle world's obfuscation
+           /ofc use <blacklist/whitelist> - Toggle if Worlds list is using as blacklist or whitelist  
            /chunk [radius] - Resend chunks within a certain radius around the player
 ```
