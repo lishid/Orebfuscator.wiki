@@ -22,5 +22,6 @@ ProximityHider works by hiding chests, furnaces and any block of your choice unt
 * [[Configuration File]]
 * [[Commands]]
 * [[Permissions]]
+* [[About deobfuscation on block break]]
 * [[Version History]]
 * [[Plugin History]]
