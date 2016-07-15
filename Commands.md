@@ -15,7 +15,7 @@
            /ofc <enable/disable> cache - Toggle cache usage
            /ofc <enable/disable> axr - Toggle AntiTexturePackAndFreecam
            /ofc <enable/disable> notification - Toggle Login Notification
-           /ofc <enable/disable> <worldname> - Toggle world's obfuscation
+           /ofc <enable/disable> world <worldname> - Toggle world's obfuscation
            /ofc use <blacklist/whitelist> - Toggle if Worlds list is using as blacklist or whitelist  
            /chunk [radius] - Resend chunks within a certain radius around the player
 ```
