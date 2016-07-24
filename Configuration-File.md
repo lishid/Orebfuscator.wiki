@@ -81,6 +81,7 @@ Lists:
 	RandomBlocks:
 	Used when EngineMode is 2
 	List of blocks used to randomly replace target blocks with when obfuscating.
+        Tile entities (such as chests, signs and etc) cannot be used as random blocks.
 	
 	ProximityHiderBlocks:
 	Blocks to hide for ProximityHider.
