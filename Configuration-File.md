@@ -74,6 +74,10 @@ Booleans:
 	When it has False value then Worlds list is treated as whitelist, i.e. only listed worlds will be obfuscated.
 	Default: True
 
+	NoObfuscationForMetadata:
+	When it has True value then players with tag specified in NoObfuscationForMetadataTagName see non-obuscated world.
+	Useful for NPC players (for example in Citizens plugin)
+
 Lists:
 	ObfuscateBlocks:
 	Blocks to obfuscate. Put ores and chest here.
@@ -97,5 +101,9 @@ Lists:
 
 Strings:
 
+	CacheLocation:
 	Relative path to the folder where cache files will be stored.
 	Default: orebfuscator_cache
+
+	NoObfuscationForMetadataTagName:
+	Look at NoObfuscationForMetadata description for details
