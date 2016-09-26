@@ -36,6 +36,10 @@ Integers:
 	AirGeneratorMaxChance:
 	Chance that the AntiTexturePackAndFreecam feature generates an air block
 	Default: 43
+
+	DeleteCacheFilesAfterDays:
+	Number of days of "inactivity" of cache file after which it will be automatically deleted.
+	Default: 0 (feature is disabled)
 	
 Booleans:
 
