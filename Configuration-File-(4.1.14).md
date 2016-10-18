@@ -76,4 +76,25 @@ Stores keys under ProximityHider subsection
 |ObfuscateAboveY|true - will be obfuscated blocks above or at **Y** level<br>false - will be obfuscated blocks below or at **Y** level|false
 |Y|**Y** value for ObfuscateAboveY rule|255
 |ProximityHiderBlocks|List of blocks to obfuscate|
-|ProximityHiderBlockSettings|List of specific settings for blocks. For example it is possible to specify that SIGN will be obfuscated only below sea level, but but above it - no, this is useful to show normal signs in towns and hide them in undeground warehouses|
+|ProximityHiderBlockSettings|List of specific settings for blocks.<br>For example it is possible to specify that SIGN will be obfuscated only below sea level, but above it - no, this is useful to show normal signs in towns and hide them in undeground warehouses|
+
+### ProximityHiderBlockSettings
+
+Each item in the list has key which is either block name or block id and could have following settings:
+
+|Key|Description|
+|---|---|
+|ObfuscateAboveY|The same as global **ObfuscateAboveY** for ProximityHider but specific for block
+|Y|The same as global **Y** for ProximityHider but specific for block
+
+Example:
+
+```
+ProximityHiderBlockSettings:
+  SIGN_POST:
+    Y: 51
+    ObfuscateAboveY: false
+  WALL_SIGN:
+    Y: 51
+    ObfuscateAboveY: false
+```
