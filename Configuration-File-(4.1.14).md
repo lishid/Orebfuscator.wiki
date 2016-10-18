@@ -63,4 +63,16 @@ Each world is identified by custom unique key and could have following settings:
 |ObfuscateBlocks|Blocks to obfuscate. Put ores and chest here.|
 |RandomBlocks|Used when EngineMode is 2<br>List of blocks used to randomly replace target blocks with when obfuscating.<br>Tile entities (such as chests, signs and etc) cannot be used as random blocks.|
 
-###
+### ProximityHider
+
+Stores keys under ProximityHider subsection
+
+|Key|Description|Default Value
+|---|---|---|
+|Enabled|Specifies if [[ProximityHider]] is enabled|true
+|Distance|Distance used to show blocks hidden by ProximityHider|8
+|UseSpecialBlock|Use SpecialBlock for obfuscation instead of from the Engine (stone for Engine 1 and random block for Engine 2).|true
+|SpecialBlock|Block used for obfuscation in ProximityHider|STONE
+|ObfuscateAboveY|true - will be obfuscated blocks above or at **Y** level<br>false - will be obfuscated blocks below or at **Y** level|false
+|Y|**Y** value for ObfuscateAboveY rule|255
+|ProximityHiderBlocks|List of blocks to obfuscate|
