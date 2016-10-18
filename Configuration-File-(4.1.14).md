@@ -31,3 +31,22 @@
 |---|---|---|
 |CacheLocation|Relative path to the folder where cache files will be stored.|orebfuscator_cache
 |NoObfuscationForMetadataTagName|Look at NoObfuscationForMetadata description for details|NPC
+
+## List of worlds
+
+List of worlds could contain settings either by world type or by world name.
+There are 4 types of worlds:
+- **DEFAULT** is the base set of settings for all worlds
+- **NORMAL** is the set of settings for worlds with NORMAL environment
+- **NETHER** is the set of settings for worlds with NETHER environment
+- **THE_END** is the set of settings for worlds with THE_END environment 
+
+World settings by types NORMAL, NETHER and THE_END always inherits DEFAULT world type settings. This means that for example it is possible to make Orebfuscator enabled for all worlds by specifying this in DEFAULT settings and override this in another world settings.
+
+World settings by names always inherits settings for world type of appropriate environment.
+
+List of worlds is specified in **Worlds** section.
+
+Each world is identified by custom unique key and could have following settings:
+
+### 
