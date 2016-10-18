@@ -49,4 +49,18 @@ List of worlds is specified in **Worlds** section.
 
 Each world is identified by custom unique key and could have following settings:
 
-### 
+### Basic settings
+|Key|Description|Default Value
+|---|---|---|
+|Types|List of world types|
+|Names|List of world names|
+|Enabled|Specifies if obfuscation is enabled for these worlds|true
+|AntiTexturePackAndFreecam|Protection against x-ray texture packs and freecam.|true
+|AirGeneratorMaxChance|Chance that the AntiTexturePackAndFreecam feature generates an air block|43
+|DarknessHideBlocks|Hide blocks from DarknessObfuscateBlocks when light level is 0|false
+|DarknessBlocks|Blocks to obfuscate using DarknessHideBlocks rule|
+|Mode1Block|Obfuscation block for Engine Mode 1|STONE
+|ObfuscateBlocks|Blocks to obfuscate. Put ores and chest here.|
+|RandomBlocks|Used when EngineMode is 2<br>List of blocks used to randomly replace target blocks with when obfuscating.<br>Tile entities (such as chests, signs and etc) cannot be used as random blocks.|
+
+###
