@@ -20,6 +20,7 @@ ProximityHider works by hiding chests, furnaces and any block of your choice unt
 * [[FAQ]]
 * [[How to properly configure Orebfuscator]]
 * [[Configuration File]]
+* [Configuration File: example of how to disable or enable worlds](/lishid/Orebfuscator/wiki/Configuration-File#example-how-to-disable-or-enable-worlds)
 * [[Commands]]
 * [[Permissions]]
 * [[About deobfuscation on block break]]
