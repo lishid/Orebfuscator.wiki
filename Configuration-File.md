@@ -99,7 +99,7 @@ ProximityHiderBlockSettings:
     ObfuscateAboveY: false
 ```
 
-### Example: how to disable worlds
+### Example: how to disable or enable worlds
 
 For example we need to disable two worlds - world_nether and world_the_end
 In this case new sub-section could be added under **Worlds** section:
