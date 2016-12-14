@@ -98,3 +98,38 @@ ProximityHiderBlockSettings:
     Y: 51
     ObfuscateAboveY: false
 ```
+
+### Example: how to disable worlds
+
+For example we need to disable two worlds - world_nether and world_the_end
+In this case new sub-section could be added under **Worlds** section:
+
+```
+  DisabledWorlds:
+    Names:
+    - world_nether
+    - world_the_end
+    Enabled: false
+```
+
+Draw attention that I chosen name **DisabledWorlds** for sub-section.
+Actually could be chosen any name, the only requirement is that this name should be unique under **Worlds** section.
+
+For example now we need to make obfuscation disabled for all world by default and enable it only for some worlds.
+In this case Enabled attribute for sub-section for world type **DEFAULT** should be set for false.
+By default sub-section name is Default:
+```
+Worlds:
+  Default:
+    Types:
+    - DEFAULT
+    Enabled: false
+```
+
+Then create new sub-section where specified enabled worlds:
+```
+  EnabledWorlds:
+    Names:
+    - world_normal
+    Enabled: true
+```
