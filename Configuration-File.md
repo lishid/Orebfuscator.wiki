@@ -57,6 +57,7 @@ Each world is identified by custom unique key and could have following settings:
 |Enabled|Specifies if obfuscation is enabled for these worlds|true
 |AntiTexturePackAndFreecam|Protection against x-ray texture packs and freecam.|true
 |AirGeneratorMaxChance|Chance that the AntiTexturePackAndFreecam feature generates an air block|43
+|BypassObfuscationForSignsWithText|When True then obfuscation will be bypassed for sign blocks with text|false
 |DarknessHideBlocks|Hide blocks from DarknessObfuscateBlocks when light level is 0|false
 |DarknessBlocks|Blocks to obfuscate using DarknessHideBlocks rule|
 |Mode1Block|Obfuscation block for Engine Mode 1|STONE
